@@ -25,8 +25,6 @@
 
 ## 💎 二、USDTpay.info 核心价格优势
 
-<img width="1199" height="742" alt="屏幕截图 2026-11-17 162212" src="https://github.com/user-attachments/assets/cfbdfd7c-89f9-4df1-879f-c65c7d4b4ff7" />
-
 
 对于虚拟信用卡用户来说，开卡成本、月费和充值费率直接影响长期使用成本。
 
@@ -221,6 +219,6 @@ USDTpay.info 以低门槛、低费用和丰富的应用场景为主要特色：
 
 ### 👉 官方网站：https://usdtpay.info/
 
-👉 [立即注册 USDTpay，开启全球虚拟卡服务](https://usdtpay.info/?from=276056095990809854)
+👉 [立即注册 USDTpay，开启全球虚拟卡服务](https://usdtpay.info/sign-in?action=create&referral=ABPFTNNFURWBJQHQ)
 
 **USDTpay.info —— 低成本开卡，让 USDT 连接全球线上消费！**
