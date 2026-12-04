@@ -129,8 +129,6 @@ USDTpay.info 仅需预存 **10 USD**，让用户能够以较低的资金门槛�
 
 ## 💰 五、邀请好友注册消费，享受 30% 奖励
 
-<img width="1651" height="890" alt="屏幕截图 2026-11-17 161954" src="https://github.com/user-attachments/assets/3d8ccc3c-2a4e-4c3b-ab38-8f81ed752aed" />
-
 
 USDTpay.info 不仅关注数字资产兑换和信用卡支付体验，也为用户提供邀请推广奖励机制。
 
